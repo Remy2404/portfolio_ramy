@@ -1,3 +1,4 @@
+import { siteConfig } from "@/lib/config/site"
 import type { SocialIconName } from "@/lib/types/portfolio"
 
 export interface ContactCta {
@@ -20,7 +21,7 @@ export const contactData: ContactData = {
   ctas: [
     {
       label: "Hire Me",
-      href: "mailto:ramy@example.com?subject=Hiring%20Inquiry",
+      href: `${siteConfig.email}?subject=Hiring%20Inquiry`,
       icon: "mail",
       variant: "primary",
     },
@@ -32,13 +33,13 @@ export const contactData: ContactData = {
     },
     {
       label: "GitHub",
-      href: "https://github.com/ramy2404",
+      href: siteConfig.github,
       icon: "github",
       variant: "outline",
     },
     {
       label: "LinkedIn",
-      href: "https://linkedin.com/in/ramy2404",
+      href: siteConfig.linkedin,
       icon: "linkedin",
       variant: "outline",
     },
